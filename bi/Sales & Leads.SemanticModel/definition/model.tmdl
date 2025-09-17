@@ -1,0 +1,36 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["connection_string","Customers","closed_deals","Geolocation Customers","Orders","order_items","Payments","Products","Leads","Reviews","Sellers","Geolaction Sellers","Reviews_Defect","Product_Segments","database"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBIDesktopVersion = 2.147.7768.4 (Main)+1de83c1927f5084e1ddff9c9939f83132229167b
+
+annotation PBI_ProTooling = ["DevMode","WebModelingEdit","CalcGroup","DaxQueryView_Desktop","TMDL-Extension"]
+
+annotation __PBIService_Versioning_SaveVersion = 68cd86dd-66ec-4695-89fc-9d3811762236
+
+ref table Customers
+ref table closed_deals
+ref table 'Geolocation Customers'
+ref table Orders
+ref table order_items
+ref table Payments
+ref table Products
+ref table Leads
+ref table Reviews
+ref table Sellers
+ref table MeasuresTable
+ref table 'Time Intelligence'
+ref table Date
+ref table 'Geolocation Sellers'
+
+ref cultureInfo en-GB
+

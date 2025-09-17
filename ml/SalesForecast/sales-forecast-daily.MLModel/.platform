@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLModel",
+    "displayName": "sales-forecast-daily"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1cf210c6-b84d-a593-4c04-85110fd9b12d"
+  }
+}

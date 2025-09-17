@@ -1,0 +1,136 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/graphqlApi/definition/1.0.0/schema.json",
+  "datasources": [
+    {
+      "objects": [
+        {
+          "actions": {
+            "Query": "Enabled",
+            "Query_by_pk": "Enabled",
+            "Create": "Enabled",
+            "Update": "Enabled",
+            "Delete": "Enabled"
+          },
+          "fieldMappings": {
+            "customer_city": "customer_city",
+            "customer_id": "customer_id",
+            "customer_state": "customer_state",
+            "customer_unique_id": "customer_unique_id",
+            "customer_zip_code_prefix": "customer_zip_code_prefix"
+          },
+          "graphqlType": "Customers",
+          "relationships": [],
+          "sourceObject": "dbo.Customers",
+          "sourceObjectType": "Table"
+        },
+        {
+          "actions": {
+            "Query": "Enabled",
+            "Query_by_pk": "Enabled",
+            "Create": "Enabled",
+            "Update": "Enabled",
+            "Delete": "Enabled"
+          },
+          "fieldMappings": {
+            "Category": "Category",
+            "product_segment": "product_segment"
+          },
+          "graphqlType": "product_segments",
+          "relationships": [],
+          "sourceObject": "dbo.product_segments",
+          "sourceObjectType": "Table"
+        },
+        {
+          "actions": {
+            "Query": "Enabled",
+            "Query_by_pk": "Enabled",
+            "Create": "Enabled",
+            "Update": "Enabled",
+            "Delete": "Enabled"
+          },
+          "fieldMappings": {
+            "Category": "Category",
+            "product_category_name": "product_category_name",
+            "product_description_lenght": "product_description_lenght",
+            "product_height_cm": "product_height_cm",
+            "product_id": "product_id",
+            "product_length_cm": "product_length_cm",
+            "product_name_lenght": "product_name_lenght",
+            "product_photos_qty": "product_photos_qty",
+            "product_weight_g": "product_weight_g",
+            "product_width_cm": "product_width_cm"
+          },
+          "graphqlType": "Products",
+          "relationships": [
+            {
+              "cardinality": "ManyToOne",
+              "field": "product_segments",
+              "linkingSourceFields": [],
+              "linkingTargetFields": [],
+              "sourceFields": [
+                "Category"
+              ],
+              "targetFields": [
+                "Category"
+              ],
+              "targetObject": "dbo.product_segments"
+            }
+          ],
+          "sourceObject": "dbo.Products",
+          "sourceObjectType": "Table"
+        },
+        {
+          "actions": {
+            "Query": "Enabled",
+            "Query_by_pk": "Enabled",
+            "Create": "Enabled",
+            "Update": "Enabled",
+            "Delete": "Enabled"
+          },
+          "fieldMappings": {
+            "customer_id": "customer_id",
+            "product_id": "product_id",
+            "recommendation_model": "recommendation_model",
+            "recommendation_model_version": "recommendation_model_version",
+            "recommendation_ts_utc": "recommendation_ts_utc",
+            "score": "score"
+          },
+          "graphqlType": "user_product_recommendation",
+          "relationships": [
+            {
+              "cardinality": "ManyToOne",
+              "field": "customers",
+              "linkingSourceFields": [],
+              "linkingTargetFields": [],
+              "sourceFields": [
+                "customer_id"
+              ],
+              "targetFields": [
+                "customer_id"
+              ],
+              "targetObject": "dbo.Customers"
+            },
+            {
+              "cardinality": "ManyToOne",
+              "field": "products",
+              "linkingSourceFields": [],
+              "linkingTargetFields": [],
+              "sourceFields": [
+                "product_id"
+              ],
+              "targetFields": [
+                "product_id"
+              ],
+              "targetObject": "dbo.Products"
+            }
+          ],
+          "sourceObject": "dbo.user_product_recommendation",
+          "sourceObjectType": "Table"
+        }
+      ],
+      "sourceItemId": "d16649a1-d597-46bf-af66-d6ea7843f4fb",
+      "sourceType": "SqlAnalyticsEndpoint",
+      "sourceWorkspaceId": "b4ba9f01-c20c-447d-b0b7-68cc5a9daa00"
+    }
+  ]
+}

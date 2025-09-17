@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Sales & Leads - Enhanced"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ab1202b9-5df8-88ae-48a2-6db5ca7e7858"
+  }
+}

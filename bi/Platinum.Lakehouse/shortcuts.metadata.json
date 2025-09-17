@@ -1,0 +1,193 @@
+[
+  {
+    "name": "user_product_recommendation",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/user_product_recommendation",
+        "itemId": "8f2df7f9-73f8-4722-b0d7-698dcc04e57e",
+        "workspaceId": "47483553-e78c-490a-962f-e9cd47be5042"
+      }
+    }
+  },
+  {
+    "name": "Sellers",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Sellers",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "sales_forecast",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/sales_forecast",
+        "itemId": "8f2df7f9-73f8-4722-b0d7-698dcc04e57e",
+        "workspaceId": "47483553-e78c-490a-962f-e9cd47be5042"
+      }
+    }
+  },
+  {
+    "name": "Sales_Daily",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Sales_Daily",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "reviews_defect",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/reviews_defect",
+        "itemId": "8f2df7f9-73f8-4722-b0d7-698dcc04e57e",
+        "workspaceId": "47483553-e78c-490a-962f-e9cd47be5042"
+      }
+    }
+  },
+  {
+    "name": "Reviews",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Reviews",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "Products",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Products",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "product_segments",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/product_segments",
+        "itemId": "8f2df7f9-73f8-4722-b0d7-698dcc04e57e",
+        "workspaceId": "47483553-e78c-490a-962f-e9cd47be5042"
+      }
+    }
+  },
+  {
+    "name": "Payments",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Payments",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "Orders",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Orders",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "Leads",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Leads",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "GeolocationSellers",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Geolocation Sellers",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "GeolocationCustomers",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Geolocation Customers",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "Date",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Date",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  },
+  {
+    "name": "Customers",
+    "path": "/Tables",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/Customers",
+        "itemId": "fc4e2815-f5ab-9052-4463-e5f89a9e8ad4",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "Lakehouse"
+      }
+    }
+  }
+]

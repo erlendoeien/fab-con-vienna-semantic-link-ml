@@ -1,0 +1,12 @@
+/// The connection string for the src database(s)
+expression connection_string = "p2gnhr3dygrenigvwm3xdtyqxi-agp3vnamyj6ujmfxndgfvhnkaa.datawarehouse.fabric.microsoft.com" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = "Text"]
+	lineageTag: 1f1e3160-c38d-4d71-8917-deb0097802d3
+
+	annotation PBI_ResultType = Text
+
+/// the name of the database (i.e lakehouse)
+expression database = "Platinum" meta [IsParameterQuery = true, IsParameterQueryRequired = false, Type = "Text"]
+	lineageTag: 2d6160c2-d55c-4084-9f5c-c766da02d5ee
+
+	annotation PBI_ResultType = Text
+

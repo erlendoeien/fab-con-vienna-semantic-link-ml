@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLExperiment",
+    "displayName": "Forecast_Sales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "45e9b58f-e41b-ad15-4837-461a51d9f381"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MLExperiment",
+    "displayName": "Product_RecSys_Inference"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "64d3f6d5-c49f-aa53-442a-5b30eb9ff5cf"
+  }
+}

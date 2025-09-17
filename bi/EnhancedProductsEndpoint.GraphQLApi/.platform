@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "GraphQLApi",
+    "displayName": "EnhancedProductsEndpoint"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7ac86e70-7471-99f1-4160-891a63bd3da4"
+  }
+}
